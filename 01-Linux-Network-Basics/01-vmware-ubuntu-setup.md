@@ -90,4 +90,5 @@ df -h
 
 ## 다음 단계
 
-- [02. 기본 명령어와 권한](./02-linux-basic-commands-permissions.md) — `sudo`, 디렉터리 생성, 패키지 관리
+- 설치 직후 겪은 문제는 [`03-Troubleshooting-Reports`](../03-Troubleshooting-Reports)에서 원인과 조치까지 정리합니다.
+- 명령어·파일 시스템·사용자 관리 강의 필기는 Notion 학습 노트에 이어서 정리합니다.

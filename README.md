@@ -48,7 +48,7 @@
 
 | 폴더 | 설명 | 문서 |
 | :--- | :--- | :--- |
-| [`01-Linux-Network-Basics`](./01-Linux-Network-Basics) | 리눅스 운영·네트워크 기초 실습 기록 | 4편 |
+| [`01-Linux-Network-Basics`](./01-Linux-Network-Basics) | 리눅스 운영·네트워크 기초 실습 환경 기록 | 1편 |
 | [`02-HomeLab-Architecture`](./02-HomeLab-Architecture) | 홈랩 구성도, 가상화 환경, 시스템 설계 | 목차 |
 | [`03-Troubleshooting-Reports`](./03-Troubleshooting-Reports) | 장애 현상·원인 분석·조치·재발 방지 보고서 | 4편 |
 | [`04-AWS-Cloud-Lab`](./04-AWS-Cloud-Lab) | AWS 서비스 실습, 클라우드 아키텍처와 보안 설정 | 목차 |
@@ -57,9 +57,6 @@
 ### 01 · 리눅스·네트워크 기초
 
 - [01. VMware + Ubuntu 실습 환경 구축](./01-Linux-Network-Basics/01-vmware-ubuntu-setup.md)
-- [02. 기본 명령어와 권한 — `sudo`, `mkdir -p`, 패키지 관리](./01-Linux-Network-Basics/02-linux-basic-commands-permissions.md)
-- [03. 파일 시스템(FHS)과 inode·링크](./01-Linux-Network-Basics/03-filesystem-fhs-inode-links.md)
-- [04. 사용자 관리 — `useradd`·`userdel`·`passwd`, 계정·그룹 관련 파일](./01-Linux-Network-Basics/04-user-management.md)
 
 ### 03 · 트러블슈팅 보고서
 
@@ -108,7 +105,7 @@
 
 | 구분 | 상태 |
 | :--- | :--- |
-| 01 리눅스·네트워크 기초 | 실습 진행 중 — 기본 명령어·권한·파일 시스템·사용자 관리 정리 완료 |
+| 01 리눅스·네트워크 기초 | 실습 환경(VMware·Ubuntu) 구축 완료 — 강의 필기는 Notion에 정리 |
 | 02 홈랩 설계 | 구성도 작성 예정 |
 | 03 트러블슈팅 보고서 | 실습 중 발생한 4건 정리 완료, 계속 추가 |
 | 04 AWS 클라우드 | SAA 로드맵에 맞춰 실습 예정 |
