@@ -122,7 +122,7 @@ test2:x:1004:
 
 ```
 $ cat /etc/passwd                     # 전체 계정
-$ cut -d: -f1 /etc/passwd             # 사용자명만 (−d 구분자 :, −f 1번 필드)
+$ cut -d: -f1 /etc/passwd             # 사용자명만 (-d 구분자 :, -f 1번 필드)
 $ grep /bin/bash /etc/passwd          # 로그인 셸이 bash인 계정만
 ```
 
